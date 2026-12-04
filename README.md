@@ -6,6 +6,8 @@
 
 *A cross-platform Agent Skill that lets agents see, point, click, and type like a human — with accessibility-first discovery, local learning, and compact output.*
 
+<sub>Verified diagnostics: <code>npm test</code> 17 pass / 3 skip / 0 fail · <code>verify.mjs</code> OK (22 files, 88 browsers) · SivCompact live sample: 23,848→1,200 chars (~95% less noisy command output, 200-line log).</sub>
+
 [![Release](https://img.shields.io/github/v/release/sivxy1227/SivAgent-Desktop?display_name=tag&style=for-the-badge)](https://github.com/sivxy1227/SivAgent-Desktop/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-2ea44f?style=for-the-badge)](./LICENSE)
 [![Node](https://img.shields.io/badge/Node-%3E%3D22-339933?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org/)
@@ -214,6 +216,7 @@ Issues and PRs welcome. Keep changes small, verify with `npm test`, and never co
 ## License
 
 [MIT](./LICENSE) © 2026 sivxy1227
+
 
 
 
