@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "product": {
+    "name": "APP_NAME",
+    "version": null,
+    "executable_or_bundle": null,
+    "engine_or_toolkit": null
+  },
+  "platform": "unknown",
+  "profile_status": "partial",
+  "capabilities": [],
+  "stable_ui_patterns": [],
+  "workflows": [],
+  "sources": [],
+  "last_verified": "YYYY-MM-DD",
+  "sensitive_data_stored": false
+}

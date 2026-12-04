@@ -1,0 +1,198 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Universal Desktop Intelligence app profile",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "product",
+    "platform",
+    "profile_status",
+    "capabilities",
+    "sources",
+    "last_verified"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "product": {
+      "type": "object",
+      "required": [
+        "name"
+      ],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "version": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "executable_or_bundle": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "engine_or_toolkit": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "platform": {
+      "type": "string",
+      "enum": [
+        "windows",
+        "macos",
+        "linux",
+        "unknown"
+      ]
+    },
+    "profile_status": {
+      "type": "string",
+      "enum": [
+        "partial",
+        "verified",
+        "stale",
+        "unknown"
+      ]
+    },
+    "capabilities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "capability",
+          "status",
+          "verification_method"
+        ],
+        "properties": {
+          "capability": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "supported",
+              "unsupported",
+              "unknown",
+              "partial"
+            ]
+          },
+          "verification_method": {
+            "type": "string",
+            "enum": [
+              "verified-runtime",
+              "verified-official-docs",
+              "inferred",
+              "unknown"
+            ]
+          },
+          "notes": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "stable_ui_patterns": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "pattern",
+          "confidence"
+        ],
+        "properties": {
+          "pattern": {
+            "type": "string"
+          },
+          "confidence": {
+            "type": "string",
+            "enum": [
+              "high",
+              "medium",
+              "low"
+            ]
+          },
+          "notes": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "workflows": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "steps",
+          "verified"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "steps": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "verified": {
+            "type": "boolean"
+          },
+          "source": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "url",
+          "title",
+          "checked_at"
+        ],
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "title": {
+            "type": "string"
+          },
+          "checked_at": {
+            "type": "string"
+          },
+          "version_scope": {
+            "type": "string"
+          },
+          "confidence": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "last_verified": {
+      "type": "string"
+    },
+    "sensitive_data_stored": {
+      "const": false
+    }
+  },
+  "additionalProperties": false
+}

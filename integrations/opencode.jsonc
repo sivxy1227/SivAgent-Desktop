@@ -1,0 +1,15 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "agent-desktop": {
+      "type": "local",
+      "command": ["agent-desktop", "mcp"],
+      "enabled": true
+    },
+    "agent-browser": {
+      "type": "local",
+      "command": ["agent-browser", "mcp"],
+      "enabled": false
+    }
+  }
+}

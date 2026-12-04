@@ -1,0 +1,712 @@
+{
+  "schema_version": "1.0",
+  "title": "SivAgent-Desktop browser inventory",
+  "source_note": "Names, categories, engine labels, and descriptions are preserved from the user's supplied inventory. They are not an assertion that every browser is currently maintained, available on every listed OS, or compatible with every automation backend. Verify the installed product and version at runtime.",
+  "browser_count": 88,
+  "browsers": [
+    {
+      "name": "Google Chrome",
+      "category": "Cross-platform: mainstream daily drivers",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "Largest extension ecosystem and Google account sync",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Microsoft Edge",
+      "category": "Cross-platform: mainstream daily drivers",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "Windows battery optimization, vertical tabs, and Copilot integration",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Brave",
+      "category": "Cross-platform: mainstream daily drivers",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "Built-in ad/tracker blocker, Tor private windows, and crypto wallet",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Opera",
+      "category": "Cross-platform: mainstream daily drivers",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "Built-in free VPN, sidebar messengers, and workspaces",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Opera GX",
+      "category": "Cross-platform: mainstream daily drivers",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "Gaming-focused browser with CPU, RAM, and network limiters",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Vivaldi",
+      "category": "Cross-platform: mainstream daily drivers",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "Deep UI customization, tab tiling, and built-in mail/calendar/feeds",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "DuckDuckGo",
+      "category": "Cross-platform: mainstream daily drivers",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "WebView / WebKit",
+      "notes_as_supplied": "Privacy-first browser with Fire Button data clearing and tracker blocking",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Mozilla Firefox",
+      "category": "Cross-platform: independent & privacy forks",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Gecko",
+      "notes_as_supplied": "Mainstream open-source non-Chromium browser with Total Cookie Protection",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "LibreWolf",
+      "category": "Cross-platform: independent & privacy forks",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Gecko",
+      "notes_as_supplied": "Hardened Firefox fork with telemetry stripped and uBlock Origin preinstalled",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Mullvad Browser",
+      "category": "Cross-platform: independent & privacy forks",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Gecko",
+      "notes_as_supplied": "Tor-grade anti-fingerprinting engineered by the Tor Project without onion routing",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Tor Browser",
+      "category": "Cross-platform: independent & privacy forks",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Gecko",
+      "notes_as_supplied": "Multi-hop onion network routing for maximum anonymity",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Waterfox",
+      "category": "Cross-platform: independent & privacy forks",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Gecko",
+      "notes_as_supplied": "Privacy-focused Firefox fork supporting legacy and modern extensions",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Floorp",
+      "category": "Cross-platform: independent & privacy forks",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Gecko",
+      "notes_as_supplied": "Japanese Firefox derivative with dual sidebars, workspaces, and deep layout tweaks",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Zen Browser",
+      "category": "Cross-platform: independent & privacy forks",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Gecko",
+      "notes_as_supplied": "Design-forward Firefox fork built around vertical tabs and split views",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Pale Moon",
+      "category": "Cross-platform: independent & privacy forks",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Goanna",
+      "notes_as_supplied": "Independent fork maintaining classic pre-Quantum Firefox UI and extensions",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "SeaMonkey",
+      "category": "Cross-platform: independent & privacy forks",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Gecko",
+      "notes_as_supplied": "All-in-one internet suite combining browser, email client, and HTML editor",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Basilisk",
+      "category": "Cross-platform: independent & privacy forks",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Goanna",
+      "notes_as_supplied": "XUL-based browser built on the Unified XUL Platform",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Chromium",
+      "category": "Cross-platform: de-Googled & minimal Chromium",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "Open-source upstream codebase powering Chrome and most modern browsers",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Ungoogled Chromium",
+      "category": "Cross-platform: de-Googled & minimal Chromium",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "Pure Chromium with all Google web services and telemetry removed",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Helium Browser",
+      "category": "Cross-platform: de-Googled & minimal Chromium",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "Minimalist Chromium build with bundled uBlock Origin fork and anonymized extension proxy",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Thorium",
+      "category": "Cross-platform: de-Googled & minimal Chromium",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "Compiler-optimized Chromium build tuned for maximum speed on modern CPUs",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Iridium",
+      "category": "Cross-platform: de-Googled & minimal Chromium",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "Security-hardened Chromium build with strict default privacy settings",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "SRWare Iron",
+      "category": "Cross-platform: de-Googled & minimal Chromium",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "German Chromium build removing installation IDs and tracking endpoints",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Epic Privacy Browser",
+      "category": "Cross-platform: de-Googled & minimal Chromium",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "Always-on private browsing mode with built-in encrypted proxy",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Min",
+      "category": "Cross-platform: de-Googled & minimal Chromium",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink / Electron",
+      "notes_as_supplied": "Ultra-minimalist keyboard-driven browser with fuzzy search and task tabs",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "ChatGPT Atlas",
+      "category": "Cross-platform: AI-native & agentic browsers",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "OpenAI browser with built-in agent mode and contextual ChatGPT sidebar",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Perplexity Comet",
+      "category": "Cross-platform: AI-native & agentic browsers",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "AI-first browser with integrated Perplexity search and page automation",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Dia",
+      "category": "Cross-platform: AI-native & agentic browsers",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "The Browser Company's AI-native successor to Arc",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Fellou",
+      "category": "Cross-platform: AI-native & agentic browsers",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "Deep-action agentic browser capable of multi-step cross-tab workflows",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "BrowserOS",
+      "category": "Cross-platform: AI-native & agentic browsers",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "Open-source agentic browser with local LLM support and MCP server integration",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Opera Neon",
+      "category": "Cross-platform: AI-native & agentic browsers",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "Experimental concept browser focused on autonomous AI workflows",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Aside",
+      "category": "Cross-platform: AI-native & agentic browsers",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "AI-assisted research and workspace browser",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Tabbit",
+      "category": "Cross-platform: AI-native & agentic browsers",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "AI-organized tab and browsing assistant",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Arc",
+      "category": "Cross-platform: AI-native & agentic browsers",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "Spatial sidebar browser (entering sunset in Dec 2026 in favor of Dia)",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Wavebox",
+      "category": "Cross-platform: workspaces & multi-account",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "Multi-account productivity browser isolating cookies per app and workspace",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Shift",
+      "category": "Cross-platform: workspaces & multi-account",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "Workstation browser unifying multiple email, calendar, and web app accounts",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Sidekick",
+      "category": "Cross-platform: workspaces & multi-account",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "Distraction-free work browser with persistent app sidebar and session suspension",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Rambox",
+      "category": "Cross-platform: workspaces & multi-account",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "Workspace organizer consolidating hundreds of web apps into isolated profiles",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Ferdium",
+      "category": "Cross-platform: workspaces & multi-account",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "Free, open-source multi-account web app aggregator",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Island",
+      "category": "Cross-platform: enterprise & anti-detect",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "Zero-trust enterprise browser with built-in data loss prevention (DLP)",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Talon",
+      "category": "Cross-platform: enterprise & anti-detect",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "Enterprise security browser protecting corporate SaaS access on unmanaged devices",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Citrix Enterprise Browser",
+      "category": "Cross-platform: enterprise & anti-detect",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "Zero-trust browser integrated with Citrix Workspace virtual environments",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "GoLogin",
+      "category": "Cross-platform: enterprise & anti-detect",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "Multi-profile anti-detect browser with isolated digital fingerprints",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Multilogin",
+      "category": "Cross-platform: enterprise & anti-detect",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink / Gecko",
+      "notes_as_supplied": "Enterprise fingerprint-isolated browser profiles for multi-account operations",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "AdsPower",
+      "category": "Cross-platform: enterprise & anti-detect",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink / Gecko",
+      "notes_as_supplied": "Anti-detect browser with no-code RPA automation for multi-account management",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Octo Browser",
+      "category": "Cross-platform: enterprise & anti-detect",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "High-speed multi-accounting browser with kernel-level fingerprint spoofing",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "ixBrowser",
+      "category": "Cross-platform: enterprise & anti-detect",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "Free-tier anti-detect browser supporting unlimited isolated profiles",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Polypane",
+      "category": "Cross-platform: developer & keyboard-driven",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "Multi-viewport browser built for responsive web design and accessibility testing",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Responsively App",
+      "category": "Cross-platform: developer & keyboard-driven",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "Open-source dev browser rendering multiple device screen sizes simultaneously",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Blisk",
+      "category": "Cross-platform: developer & keyboard-driven",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "Developer-oriented browser featuring side-by-side mobile and desktop viewports",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Sizzy",
+      "category": "Cross-platform: developer & keyboard-driven",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "Productivity and responsive testing browser with live device simulation",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "qutebrowser",
+      "category": "Cross-platform: developer & keyboard-driven",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "QtWebEngine / Blink",
+      "notes_as_supplied": "Keyboard-driven browser inspired by Vim modal keybindings",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Falkon",
+      "category": "Cross-platform: developer & keyboard-driven",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "QtWebEngine / Blink",
+      "notes_as_supplied": "Lightweight KDE desktop browser using QtWebEngine",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Otter Browser",
+      "category": "Cross-platform: developer & keyboard-driven",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "QtWebEngine / Blink",
+      "notes_as_supplied": "Open-source recreation of the classic Opera 12 interface",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Dooble",
+      "category": "Cross-platform: developer & keyboard-driven",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "QtWebEngine / Blink",
+      "notes_as_supplied": "Lightweight, privacy-oriented cross-platform Qt browser",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Midori",
+      "category": "Cross-platform: developer & keyboard-driven",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Gecko / WebKit",
+      "notes_as_supplied": "Lightweight open-source browser designed for low resource usage",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Yandex Browser",
+      "category": "Cross-platform: regional powerhouses",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "Dominant in Russia/CIS with built-in video translation and Alice AI",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Naver Whale",
+      "category": "Cross-platform: regional powerhouses",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "South Korean browser with dual-tab split view and Naver ecosystem tools",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Cốc Cốc",
+      "category": "Cross-platform: regional powerhouses",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "Vietnamese browser with built-in torrent downloader and local search",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Maxthon",
+      "category": "Cross-platform: regional powerhouses",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "Cloud-synced browser featuring split-screen mode and built-in note-taking",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "UC Browser",
+      "category": "Cross-platform: regional powerhouses",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "Cloud-accelerated browser popular across Asia",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "360 Secure Browser",
+      "category": "Cross-platform: regional powerhouses",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink / Trident",
+      "notes_as_supplied": "Chinese dual-engine browser with built-in security scanning",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "QQ Browser",
+      "category": "Cross-platform: regional powerhouses",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink / Trident",
+      "notes_as_supplied": "Tencent browser integrated with WeChat and QQ ecosystems",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Baidu Browser",
+      "category": "Cross-platform: regional powerhouses",
+      "platform_scope": "Windows & macOS",
+      "engine_as_supplied": "Blink / Trident",
+      "notes_as_supplied": "Chinese browser tightly integrated with Baidu search and cloud services",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Apple Safari",
+      "category": "macOS-only browsers",
+      "platform_scope": "macOS",
+      "engine_as_supplied": "WebKit",
+      "notes_as_supplied": "Default macOS browser; best Apple Silicon battery life and iCloud Passkeys",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Safari Technology Preview",
+      "category": "macOS-only browsers",
+      "platform_scope": "macOS",
+      "engine_as_supplied": "WebKit",
+      "notes_as_supplied": "Apple's early-access build testing upcoming WebKit and web standards",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Orion Browser",
+      "category": "macOS-only browsers",
+      "platform_scope": "macOS",
+      "engine_as_supplied": "WebKit",
+      "notes_as_supplied": "Zero-telemetry native Mac browser supporting Chrome and Firefox extensions",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "SigmaOS",
+      "category": "macOS-only browsers",
+      "platform_scope": "macOS",
+      "engine_as_supplied": "WebKit",
+      "notes_as_supplied": "Keyboard-driven Mac browser treating tabs as tasks inside split workspaces",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Dew",
+      "category": "macOS-only browsers",
+      "platform_scope": "macOS",
+      "engine_as_supplied": "WebKit",
+      "notes_as_supplied": "Lightweight companion browser from the makers of SigmaOS",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Phi Browser",
+      "category": "macOS-only browsers",
+      "platform_scope": "macOS",
+      "engine_as_supplied": "Blink + Native AppKit/SwiftUI",
+      "notes_as_supplied": "Open-source local-first AI browser with scheduled background agents",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Yab (Yet Another Browser)",
+      "category": "macOS-only browsers",
+      "platform_scope": "macOS",
+      "engine_as_supplied": "WebKit / Blink",
+      "notes_as_supplied": "Mac-native workspace browser built for MCP connections to AI coding agents",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "iCab",
+      "category": "macOS-only browsers",
+      "platform_scope": "macOS",
+      "engine_as_supplied": "WebKit",
+      "notes_as_supplied": "Classic Mac power-browser with per-URL filter rules, kiosk mode, and offline archiving",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "OmniWeb",
+      "category": "macOS-only browsers",
+      "platform_scope": "macOS",
+      "engine_as_supplied": "WebKit",
+      "notes_as_supplied": "Pioneer of visual thumbnail vertical tabs and per-site preference profiles",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Roccat Browser",
+      "category": "macOS-only browsers",
+      "platform_scope": "macOS",
+      "engine_as_supplied": "WebKit",
+      "notes_as_supplied": "Lightweight Mac browser with visual tab previews (VisiTabs) and media grabber",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "K-Meleon",
+      "category": "Windows-only browsers",
+      "platform_scope": "Windows",
+      "engine_as_supplied": "Goanna / Gecko",
+      "notes_as_supplied": "Ultra-lightweight native Win32 browser built for low-RAM and legacy Windows PCs",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Cent Browser",
+      "category": "Windows-only browsers",
+      "platform_scope": "Windows",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "Windows Chromium build with mouse gestures, super drag-and-drop, and memory optimization",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Comodo Dragon",
+      "category": "Windows-only browsers",
+      "platform_scope": "Windows",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "Hardened Windows Chromium build paired with Comodo DNS and malware filtering",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Comodo IceDragon",
+      "category": "Windows-only browsers",
+      "platform_scope": "Windows",
+      "engine_as_supplied": "Gecko",
+      "notes_as_supplied": "Hardened Windows Firefox build with Comodo SiteInspector integration",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Lunascape",
+      "category": "Windows-only browsers",
+      "platform_scope": "Windows",
+      "engine_as_supplied": "Trident + Gecko + Blink",
+      "notes_as_supplied": "Triple-engine Windows browser switching rendering cores per tab",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "SlimBrowser",
+      "category": "Windows-only browsers",
+      "platform_scope": "Windows",
+      "engine_as_supplied": "Gecko / Trident",
+      "notes_as_supplied": "Compact Windows browser with multi-threaded download manager and form filler",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Avant Browser",
+      "category": "Windows-only browsers",
+      "platform_scope": "Windows",
+      "engine_as_supplied": "Trident + Gecko + Blink",
+      "notes_as_supplied": "Classic Windows tri-core browser with split-screen views and low RAM footprint",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Internet Explorer 11",
+      "category": "Windows-only browsers",
+      "platform_scope": "Windows",
+      "engine_as_supplied": "Trident",
+      "notes_as_supplied": "Retired standalone app; survives natively inside Microsoft Edge IE Mode",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "WebCatalog",
+      "category": "Edge-case: site-specific browsers / web-to-app wrappers",
+      "platform_scope": "Windows & macOS (varies)",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "Turns any web app into an isolated desktop app with multi-account support (Win/Mac)",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Unite",
+      "category": "Edge-case: site-specific browsers / web-to-app wrappers",
+      "platform_scope": "Windows & macOS (varies)",
+      "engine_as_supplied": "WebKit",
+      "notes_as_supplied": "Converts websites into native-feeling macOS status-bar or window apps (macOS)",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Coherence X",
+      "category": "Edge-case: site-specific browsers / web-to-app wrappers",
+      "platform_scope": "Windows & macOS (varies)",
+      "engine_as_supplied": "Blink",
+      "notes_as_supplied": "Wraps web apps into standalone Chrome-powered macOS applications (macOS)",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Lynx",
+      "category": "Edge-case: terminal / text-only browsers",
+      "platform_scope": "Windows & macOS (varies)",
+      "engine_as_supplied": "Text",
+      "notes_as_supplied": "Classic console-based plain-text web browser for Command Prompt and macOS Terminal",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "w3m",
+      "category": "Edge-case: terminal / text-only browsers",
+      "platform_scope": "Windows & macOS (varies)",
+      "engine_as_supplied": "Text",
+      "notes_as_supplied": "Terminal pager and text-mode browser supporting inline terminal images and tables",
+      "status": "inventory_entry_not_runtime_verified"
+    },
+    {
+      "name": "Links2",
+      "category": "Edge-case: terminal / text-only browsers",
+      "platform_scope": "Windows & macOS (varies)",
+      "engine_as_supplied": "Text / Graphics",
+      "notes_as_supplied": "Lightweight browser supporting both terminal text mode and basic framebuffer graphics",
+      "status": "inventory_entry_not_runtime_verified"
+    }
+  ]
+}

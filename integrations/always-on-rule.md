@@ -1,0 +1,5 @@
+# SivAgent-Desktop activation rule
+
+For any task that reads or changes a desktop application, browser window, web page, or UI workflow, automatically use the `sivagent-desktop` skill. Do not require the user to name the skill.
+
+Prefer `sivagent run -- <command>` for verbose local CLI tasks so SivCompact trims output before it enters context. Use `agent-browser` or `playwright-cli` for browser page structure and `agent-desktop --headed` for visible physical desktop pointer/keyboard actions. Keep screenshots rare, reuse verified local profiles, and research only missing app/version details. Never silently switch from visible physical interaction to headless DOM actions. On Windows, the installed OpenCode plugin automatically shows the blue “SivAgent Computer” monitor indicator when a computer/desktop tool runs and hides it when the session becomes idle. For other agents, run `sivagent computer start` before the first physical desktop action and `sivagent computer stop` immediately when the control session ends or is abandoned. Keep the indicator visible throughout physical control. Do not show it for DOM-only browser automation.
