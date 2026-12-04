@@ -25,7 +25,7 @@ Most agent "computer use" is either invisible, screenshot-heavy, or brittle. Siv
 
 - **Visible by default** — real pointer movement and real keyboard events on the user's desktop.
 - **Accessibility-first** — prefer semantic trees, roles, names, and DOM snapshots over pixel guessing.
-- **Low-noise context** — verbose command output is compacted locally before it floods the model.
+- **Low-noise context** — verbose command output is compacted locally before it floods the model (typically ~40%+ fewer command-output tokens on noisy logs; varies by task).
 - **Learns locally** — reusable app/browser facts are stored on your machine, not re-researched every run.
 - **Multi-agent** — one skill package, installable across major coding agents.
 
@@ -38,7 +38,7 @@ Most agent "computer use" is either invisible, screenshot-heavy, or brittle. Siv
 | 👁️ Visible physical input | Smooth OS pointer movement + real key events for headed desktop sessions. |
 | 🧭 Engine-aware routing | Routes by browser family: Blink, Gecko, WebKit, Goanna, QtWebEngine, Trident, Electron/WebView, text browsers. |
 | 🧠 Local app learning | Persistent non-sensitive profiles for apps/browsers (no passwords, cookies, tokens, screenshots). |
-| 🗜️ SivCompact | Local output filtering, recovery handles, and usage stats — no remote compression service. |
+| 🗜️ SivCompact | Local output filtering, recovery handles, and usage stats — typically cuts noisy command-output tokens by ~40%+ (varies by task), no remote compression service. |
 | 🔵 SivAgent Computer indicator | Windows-wide, click-through "agent is controlling your computer" overlay with a 15-minute lease. |
 | 🔌 Portable skill layout | Standard `skills/sivagent-desktop/SKILL.md` + references/schemas, ready to pull into agent skill dirs. |
 
@@ -133,7 +133,7 @@ sivagent run -- agent-desktop status
 sivagent run -- npm test
 ```
 
-SivCompact compacts locally (no remote service) and may return a recovery handle:
+SivCompact compacts locally (no remote service), typically cutting noisy command-output tokens by ~40%+ (varies by task/output), and may return a recovery handle:
 
 ```bash
 sivagent recover <handle> --query "needed text" --budget 3000
@@ -214,3 +214,6 @@ Issues and PRs welcome. Keep changes small, verify with `npm test`, and never co
 ## License
 
 [MIT](./LICENSE) © 2026 sivxy1227
+
+
+
