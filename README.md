@@ -2,11 +2,9 @@
 
 # SivAgent-Desktop
 
-**Visible desktop + browser automation skill for AI coding agents.**
+**Visible desktop + browser automation skill for AI coding agents — verified to cut noisy command output by ~95% (SivCompact sample).**
 
 *A cross-platform Agent Skill that lets agents see, point, click, and type like a human — with accessibility-first discovery, local learning, and compact output.*
-
-<sub>Verified diagnostics: <code>npm test</code> 17 pass / 3 skip / 0 fail · <code>verify.mjs</code> OK (22 files, 88 browsers) · SivCompact live sample: 23,848→1,200 chars (~95% less noisy command output, 200-line log).</sub>
 
 [![Release](https://img.shields.io/github/v/release/sivxy1227/SivAgent-Desktop?display_name=tag&style=for-the-badge)](https://github.com/sivxy1227/SivAgent-Desktop/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-2ea44f?style=for-the-badge)](./LICENSE)
@@ -186,6 +184,23 @@ npm test
 
 The verifier checks package structure, synchronized schemas, unique browser records, and CLI smoke tests. `npm test` covers compaction, recovery, redaction, exit codes, and argument handling. Physical mouse/keyboard behavior is validated on a real desktop, not by unit tests.
 
+## Verified diagnostics (2026-12-04)
+
+Measured on Windows (Node v24.21.0) from a clean clone of this repo:
+
+| Check | Command | Result |
+|---|---|---|
+| Unit/regression tests | `npm ci && npm test` | **17 pass, 3 skip, 0 fail** (20 tests; 3 Windows overlay tests skipped in this non-interactive run) |
+| Package/CLI verification | `node ./scripts/verify.mjs` | **OK** — 22 required files/schemas synced, 88 unique browsers, CLI status/help smoke passed |
+| SivCompact output reduction (live sample) | noisy 200-line build log piped to `node ./scripts/sivagent.mjs compact --budget 1200` | **23,848 → 1,200 chars** (`~5,962 → 300` tokens reported by CLI), **~95% less noisy command output** |
+
+**How the compaction sample was tested**
+1. Generated a noisy 200-line log (repeated INFO lines + one ERROR stack + one WARN).
+2. Piped it through `sivagent compact --budget 1200`.
+3. Compared input size vs compacted output size and recorded the CLI's reported char/token counts.
+
+> Note: 95% is this measured noisy-log sample at a 1200-char budget. Real savings vary by task and output shape. Overlay physical-input tests require a real interactive Windows desktop.
+
 ## Project structure
 
 ```text
@@ -216,6 +231,9 @@ Issues and PRs welcome. Keep changes small, verify with `npm test`, and never co
 ## License
 
 [MIT](./LICENSE) © 2026 sivxy1227
+
+
+
 
 
 
